@@ -34,7 +34,7 @@ A stdio-based MCP Server that wraps Doc2x v2 PDF/image capabilities into stable,
 - Exposes Doc2x capabilities to MCP clients (Codex CLI / Claude Code / custom agents).
 - Uses a unified async contract (`submit/status/wait`) for predictable automation.
 - Provides runtime safety boundaries (timeouts, polling controls, download allowlist).
-- Takes keys of the Doc2X open platform. Accounts of the international site, [doc2x.com](https://doc2x.com), are separate: its paid plans come with [an HTTP API](https://doc2x.com/help/api/) that returns a PDF as Markdown page by page, with formulas as LaTeX and tables.
+- Takes keys of the Doc2X open platform. Accounts of the international site, [doc2x.com](https://doc2x.com), are separate and give no key for this server; the site converts and translates PDFs in the browser.
 
 ## Runtime Quick Facts
 
